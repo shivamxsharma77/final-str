@@ -1,0 +1,93 @@
+{
+  "inquiries": [
+    {
+      "name": "Shivam Sharma",
+      "brand": "DOLO",
+      "email": "rrsharma022@gmail.com",
+      "phone": "+91 85894-09032",
+      "service": "Influencer Marketing",
+      "budget": "Under ₹25K",
+      "message": "asap",
+      "id": 1796239253862,
+      "time": "2026-12-02T19:20:53.862Z"
+    }
+  ],
+  "creators": [
+    [
+      "Shivam",
+      "Fitness",
+      231,
+      56,
+      2000
+    ]
+  ],
+  "users": [
+    {
+      "id": 1,
+      "role": "brand",
+      "name": "Nova Sneakers",
+      "email": "brand@demo.com",
+      "passwordHash": "9fe22c07a15a9ca41532612ba25785c2:a9c8e072535f3653bf8bcacff1770ebd7c8dc5cb61e6c3c109b8d09760d254756c1eb53ef3f8fa0a4ab95323f9a06d984cd29dbaed15a6c4e56443eed972ef4d",
+      "ban": false,
+      "created": "2026-12-02T19:19:56.036Z"
+    },
+    {
+      "id": 2,
+      "role": "creator",
+      "name": "Aarav Fit",
+      "email": "creator@demo.com",
+      "passwordHash": "9ffb0a5fc88bd82195a90fd0f9a3ba68:a3153ec433d37bca31cb941bae2bf6c130e5e62df72ec0a8d63055a7d568a01a7e75ec30283384ed216b966917086815887f41f1cb7bf6ca58076873e339cf2b",
+      "niche": "Fitness",
+      "fol": 120,
+      "price": 8000,
+      "ban": false,
+      "created": "2026-12-02T19:19:56.036Z"
+    },
+    {
+      "id": 3,
+      "role": "creator",
+      "name": "Mira Beauty",
+      "email": "mira@demo.com",
+      "passwordHash": "5561fe889d76984865a069b7b3c0adf6:2a07cf401a63d3ccc1e397818c4e2e91dfe105e3d5fcdd34abd1ea936d4b69bb119937a011f3eb0f423866c58f7e1f6b34aa9b9b8d869ef7aca80c8252e3d157",
+      "niche": "Beauty",
+      "fol": 85,
+      "price": 6000,
+      "ban": false,
+      "created": "2026-12-02T19:19:56.036Z"
+    },
+    {
+      "id": 4,
+      "role": "creator",
+      "name": "Kabir Tech",
+      "email": "kabir@demo.com",
+      "passwordHash": "ce75dcd2a526af4e77f83b67d8bf4f55:47ab98fbddc7f870cc5947891f2a591d30275759e769b647fdfe6146c3416948d31ba04f69e54a017deb9d55e188abfcc8d5eb84f622fd3a24edece8883ded26",
+      "niche": "Tech",
+      "fol": 200,
+      "price": 12000,
+      "ban": false,
+      "created": "2026-12-02T19:19:56.036Z"
+    },
+    {
+      "id": 5,
+      "role": "admin",
+      "name": "Admin",
+      "email": "admin@demo.com",
+      "passwordHash": "d078e36c3c406c39b7c8edd96e4eacb2:3409da5a9be537396cd60dcecbf3a6569a344dc4ae9981592fd2319a751041544d2f20f4a787e11d6ea695e6ff83a932f9898ce6bdf20037527bdef0a713ff39",
+      "ban": false,
+      "created": "2026-12-02T19:19:56.036Z"
+    },
+    {
+      "id": 6,
+      "role": "creator",
+      "name": "Shivam Sharma",
+      "email": "shivamxsharma77@gmail.com",
+      "passwordHash": "fe1d1daad8ca1995aaeeae303d29905c:ed1df3f1e577e02cf5b41fc6fc31966dadb2be8c65ccbe69e6b587b166ee01a9bc9a8bed6cff224588c09ac5ca6fb6b5d4817c91d6c56e91eb58e29da28c035f",
+      "ban": false,
+      "created": "2026-12-02T19:22:13.083Z",
+      "niche": "Fitness",
+      "fol": 344,
+      "price": 4999
+    }
+  ],
+  "sessions": {}
+}
